@@ -1,6 +1,6 @@
 // Offline support: cache the app shell, serve cache-first, refresh in the background.
 // Bump VERSION whenever a file changes so clients pick up the new shell.
-const VERSION = 'cheshbon-bekef-v1';
+const VERSION = 'cheshbon-bekef-v2';
 const SHELL = [
   './',
   'index.html',

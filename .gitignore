@@ -1,0 +1,15 @@
+# Build outputs & IDE
+build/
+.gradle/
+.kotlin/
+.idea/
+*.iml
+local.properties
+captures/
+
+# Deliverables (sent directly, not versioned)
+*.apk
+*.zip
+
+# Local notes for Claude (not published)
+CLAUDE.md
